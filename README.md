@@ -5,7 +5,7 @@
 💡 Interested in solving real-world business problems using data-driven insights  
 
 ## 🚀 Skills
-* Python  
+* Python  (Pandas,Numpy)
 * SQL  
 * Excel  
 * Power BI  
